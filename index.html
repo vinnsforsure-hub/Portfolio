@@ -3,109 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio || Alvin.dev</title>
-    <!-- Fonts & Icons -->
+    <meta name="description" content="Portfolio pribadi Alvin — Junior Web Developer & Server Enthusiast">
+    <meta property="og:title" content="Alvin.dev">
+    <meta property="og:description" content="Portfolio pribadi — Web Development & Server Administration">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <title>Alvin.dev</title>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Navigasi -->
-    <nav class="navbar">
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
         <a href="#" class="logo">Alvin.</a>
-        <div class="nav-links">
-            <a href="#about">Tentang</a>
-            <a href="#skills">Keahlian</a>
-            <a href="#projects">Proyek</a>
-            <a href="#contact">Kontak</a>
-        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" class="nav-link">Tentang</a></li>
+            <li><a href="#skills" class="nav-link">Keahlian</a></li>
+            <li><a href="#projects" class="nav-link">Proyek</a></li>
+            <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
-    <!-- Header / Hero -->
+    <!-- Hero -->
     <header class="hero" id="home">
-        <div class="hero-text">
-            <span class="badge">Siswa SMK RPL</span>
-            <h1>Halo! Saya <span>Alvin</span></h1>
-            <p>Saya adalah siswa kelas XI Rekayasa Perangkat Lunak (RPL) di SMKN 1 Denpasar. Saya sangat antusias belajar membuat website dan mengelola server.</p>
-            <a href="#projects" class="btn">Lihat Hasil Belajar Saya</a>
+        <div class="hero-text fade-up">
+            <span class="badge">Junior Web Developer</span>
+            <h1>Halo! Saya <span class="gradient-text">Alvin</span></h1>
+            <p><span id="typing"></span><span class="cursor">|</span></p>
+            <p class="hero-sub">Web Development &bull; Backend &bull; Server Admin</p>
+            <a href="#projects" class="btn"><i class="uil uil-rocket"></i> Lihat Hasil Belajar Saya</a>
+        </div>
+        <div class="hero-visual fade-up">
+            <div class="glow-orb"></div>
+            <div class="avatar-ring">
+                <div class="avatar-inner">A</div>
+            </div>
         </div>
     </header>
 
-    <!-- Tentang Saya -->
-    <section id="about" class="section">
+    <!-- About -->
+    <section id="about" class="section fade-up">
         <div class="section-header">
             <h2>Tentang Saya</h2>
             <div class="line"></div>
         </div>
         <div class="card about-card">
-            <p>Nama saya <strong>I Wayan Alvin Satya Utama</strong>. Saat ini saya menempuh pendidikan di SMKN 1 Denpasar jurusan Rekayasa Perangkat Lunak (RPL). Selain belajar koding dari sekolah, saya juga suka bereksperimen mengelola server game dan berlatih bela diri Pencak Silat.</p>
+            <p>Saya adalah seorang pengembang web yang antusias dalam belajar teknologi baru, terutama di bidang pengembangan web dan administrasi server. Saat ini saya sedang mendalami Rekayasa Perangkat Lunak dengan fokus pada pembuatan aplikasi web yang fungsional dan menarik.</p>
             <p>Portofolio sederhana ini saya buat sebagai catatan dan kumpulan hasil belajar saya sejauh ini. Mulai dari membuat game sederhana, mengelola server Minecraft, hingga membuat website cerita interaktif. Saya harap lewat proyek-proyek kecil ini, saya bisa terus berkembang!</p>
+            <div class="about-stats">
+                <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Proyek</span></div>
+                <div class="stat"><span class="stat-num">3</span><span class="stat-label">Bidang</span></div>
+                <div class="stat"><span class="stat-num">1</span><span class="stat-label">Tahun Belajar</span></div>
+            </div>
         </div>
     </section>
 
-    <!-- Keahlian -->
-    <section id="skills" class="section">
+    <!-- Skills -->
+    <section id="skills" class="section fade-up">
         <div class="section-header">
             <h2>Yang Sedang Saya Pelajari</h2>
             <div class="line"></div>
         </div>
         <div class="skills-container">
-            <div class="card skill-card">
-                <i class="uil uil-html5 icon-orange"></i>
+            <div class="card skill-card fade-up">
+                <div class="skill-icon"><i class="uil uil-html5"></i></div>
                 <h3>Web Dasar</h3>
                 <p>HTML, CSS, dan JavaScript untuk membuat halaman antarmuka website yang rapi dan interaktif.</p>
             </div>
-            <div class="card skill-card">
-                <i class="uil uil-server icon-orange"></i>
+            <div class="card skill-card fade-up">
+                <div class="skill-icon"><i class="uil uil-server"></i></div>
                 <h3>Backend & Database</h3>
                 <p>Mempelajari PHP dan MySQL untuk menyimpan data seperti sistem login dan skor pemain.</p>
             </div>
-            <div class="card skill-card">
-                <i class="uil uil-java-coffee icon-default"></i>
+            <div class="card skill-card fade-up">
+                <div class="skill-icon"><i class="uil uil-java-coffee"></i></div>
                 <h3>Java & Server Admin</h3>
                 <p>Pemahaman dasar Java dan pengalaman mengelola komunitas serta plugin di server Minecraft.</p>
             </div>
         </div>
     </section>
 
-    <!-- Proyek -->
-    <section id="projects" class="section">
+    <!-- Projects -->
+    <section id="projects" class="section fade-up">
         <div class="section-header">
             <h2>Hasil Proyek Belajar</h2>
             <div class="line"></div>
         </div>
         <div class="projects-grid">
-            <!-- Proyek 1 -->
-            <div class="card project-card">
+            <div class="card project-card fade-up">
+                <div class="project-icon"><i class="uil uil-books"></i></div>
                 <h3>Web Cerita Liburan</h3>
-                <p>Sebuah website statis sederhana yang berisi biodata dan cerita pengalaman liburan (Nyepi & Tahun Baru) milik saya. Dibangun khusus menggunakan murni HTML, CSS, dan JS.</p>
+                <p>Website statis berisi biodata dan cerita pengalaman liburan (Nyepi & Tahun Baru). Dibangun dengan HTML, CSS, dan JS murni.</p>
                 <div class="tags">
                     <span>HTML</span>
                     <span>CSS</span>
                     <span>JS</span>
                 </div>
-                <a href="https://website-cerita-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-                    Kunjungi Web <i class="uil uil-external-link-alt"></i>
-                </a>
             </div>
-
-            <!-- Proyek 2 -->
-            <div class="card project-card">
+            <div class="card project-card fade-up">
+                <div class="project-icon"><i class="uil uil-game-structure"></i></div>
                 <h3>Game Hang-Man</h3>
-                <p>Proyek game tebak kata berbasis web (Fullstack). Memiliki fitur registrasi akun dan sistem penyimpanan skor yang terhubung langsung dengan database MySQL.</p>
+                <p>Game tebak kata berbasis web (Fullstack) dengan fitur registrasi akun dan sistem penyimpanan skor via database MySQL.</p>
                 <div class="tags">
                     <span>PHP</span>
                     <span>MySQL</span>
                     <span>Web</span>
                 </div>
             </div>
-
-            <!-- Proyek 3 -->
-            <div class="card project-card">
+            <div class="card project-card fade-up">
+                <div class="project-icon"><i class="uil uil-server-network"></i></div>
                 <h3>Server Minecraft PvP</h3>
-                <p>Mengelola konfigurasi server publik untuk pemain komunitas. Mulai dari mengkonfigurasi plugin, sistem ekonomi dalam game, hingga maintenance teknis.</p>
+                <p>Mengelola konfigurasi server publik untuk pemain komunitas — dari plugin, sistem ekonomi dalam game, hingga maintenance teknis.</p>
                 <div class="tags">
                     <span>Java</span>
                     <span>Server Admin</span>
@@ -114,8 +127,8 @@
         </div>
     </section>
 
-    <!-- Kontak -->
-    <section id="contact" class="section">
+    <!-- Contact -->
+    <section id="contact" class="section fade-up">
         <div class="section-header">
             <h2>Hubungi Saya</h2>
             <div class="line"></div>
@@ -123,8 +136,6 @@
         <div class="card contact-card">
             <p class="contact-desc">Punya peluang magang, ide proyek, atau sekadar ingin berdiskusi tentang teknologi? Jangan ragu untuk menyapa!</p>
             <div class="contact-buttons">
-                <a href="mailto:vinnsforsure@gmail.com" class="btn btn-email"><i class="uil uil-envelope"></i> Email</a>
-                <a href="https://wa.me/6285738294504" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><i class="uil uil-whatsapp"></i> WhatsApp</a>
                 <a href="https://github.com/vinnsforsure-hub" target="_blank" rel="noopener noreferrer" class="btn btn-github"><i class="uil uil-github"></i> GitHub</a>
             </div>
         </div>
@@ -132,8 +143,9 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>Dibuat dengan penuh semangat belajar oleh Alvin &copy; 2026</p>
+        <p>Dibuat dengan <i class="uil uil-heart"></i> oleh Alvin &copy; 2026</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
